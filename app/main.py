@@ -15,6 +15,8 @@ from app.providers.base import TranscriptionProvider
 from app.providers.whisper_provider import WhisperProvider
 from app.services.transcription import AudioInspector, TranscriptionService
 
+import utils.transport
+import utils.session
 logger = logging.getLogger(__name__)
 
 # Room for multipart boundaries and the small form fields around the file itself.
